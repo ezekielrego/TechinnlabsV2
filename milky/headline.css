@@ -1,0 +1,28 @@
+.hero > .container > div:nth-child(3) .border-button-light-blur {display:none!important;}
+.hero > .container > div:nth-child(3) a {background:linear-gradient(145deg,#fffef7,#e1e2e8)!important;color:#32343c!important;border-color:#fffdf0cc!important;box-shadow:0 0 24px #fff3d830,inset 0 1px 1px #fff;transition:box-shadow .25s,background .25s,transform .25s;}
+.hero > .container > div:nth-child(3) a > div {display:none!important;}
+.hero > .container > div:nth-child(3) a span,.hero > .container > div:nth-child(3) a svg {color:inherit!important;}
+.hero > .container > div:nth-child(3) a:hover {background:#fffaf0!important;box-shadow:0 0 36px #fff6d85c,inset 0 1px 1px #fff;transform:translateY(-2px);}
+.hero > .container > div:nth-child(3) a:focus-visible {outline:2px solid #fff3cb;outline-offset:5px;}
+@media(prefers-reduced-motion:reduce){.hero > .container > div:nth-child(3) a{transition:none}.hero > .container > div:nth-child(3) a:hover{transform:none}}
+/* Replace only the hero screenshot; retain its responsive position and the original falling light. */
+.hero img[src*="hero-illustration"] {display:none!important;}
+.hero .milky-hero-stage {position:absolute;left:93px;bottom:141px;width:calc(854px * .8984375);aspect-ratio:1380/1024;height:auto;transform:scaleX(-1) translateX(var(--milk-center-x,0px)) translateY(-40px);z-index:25;border:0;border-radius:0;background:transparent;overflow:hidden;}
+.milky-hero-root {position:relative;width:111.304347826%;margin-left:-11.304347826%;height:100%;z-index:2;}
+.milky-hero-root [data-testid="liquid-milk-container"] {position:relative;width:100%;height:100%;user-select:none;}
+.milky-hero-root canvas {display:block;width:100%;height:100%;background:transparent;touch-action:pan-y;}
+.milky-hero-root img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;}
+.milky-hero-root .sr-only {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+@media(max-width:1279px){.hero .milky-hero-stage{left:109px;bottom:138px;width:calc(728px * .8984375);}}
+@media(max-width:1023px){.hero .milky-hero-stage{left:6.533%;bottom:9.5%;width:calc(65.333% * .8984375);}}
+@media(max-width:767px){.hero .milky-hero-stage{position:relative;left:8.375%;bottom:auto;margin-top:18.7%;width:calc(83.75% * .8984375);min-width:0;}}
+@media(max-width:639px){.hero .milky-hero-stage{left:8.333%;margin-top:21.6%;width:calc(83.333% * .8984375);}}
+@media(max-width:413px){.hero .milky-hero-stage{margin-top:70px;}}
+
+/* Fade out the old screenshot rim baked into the beam video. The vertical light remains. */
+.hero video {mask-image:linear-gradient(to bottom,#000 42%,transparent 50%);-webkit-mask-image:linear-gradient(to bottom,#000 42%,transparent 50%);}
+
+/* Remove the old hero caption and scrolling categories as a single unit. */
+.hero > .container > div:last-child {display:none!important;}
+
+.hero > .hero-dish-boundary {position:absolute;inset:0;width:100%;height:100%;z-index:26;pointer-events:none;overflow:visible;}

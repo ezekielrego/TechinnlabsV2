@@ -1,0 +1,10 @@
+/* Mirror the hero composition, then counter-mirror readable content. */
+.hero { transform: scaleX(-1); }
+.hero > .container > h1,
+.hero > .container > p,
+.hero > .container > div:nth-child(3),
+.hero > .container > div:last-child,
+.hero img[src*="hero-illustration"] { transform: scaleX(-1); }
+.hero > .container > h1,
+.hero > .container > p,
+.hero > .container > div:nth-child(3) { text-align: right; }

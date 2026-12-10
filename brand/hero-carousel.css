@@ -1,0 +1,454 @@
+/* Match top nav to the dark carousel backdrop cleanly. */
+body > header {
+  background: rgba(9, 10, 12, 0.92) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Remove the old hero carousel content, mirror transform, and loaders totally. */
+.hero {
+  transform: none !important;
+  position: relative !important;
+  height: auto !important;
+  min-height: 0 !important;
+  background: #090a0c !important;
+  padding: 84px 24px 40px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Hide removed sections (Unmatched productivity & Work together) cleanly after Next.js hydration. */
+.hero + div.overflow-hidden,
+main > div:has(> .stay-productive),
+main > div:has(> .work-together),
+.stay-productive,
+.work-together {
+  display: none !important;
+}
+
+/* Reorder main sections and connect Sync with GitHub directly above the bottom nav. */
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+main > .hero {
+  order: 1;
+}
+
+main > div:has(> .source-of-truth),
+main > section.source-of-truth {
+  order: 2;
+}
+
+.source-of-truth {
+  padding-top: 112px !important;
+}
+
+@media (min-width: 768px) {
+  .source-of-truth .container-wide {
+    max-width: 864px !important;
+  }
+
+  .source-of-truth .container-wide > div {
+    position: relative !important;
+    display: block !important;
+  }
+
+  /* Hide Chat with team and Manage projects on the calendar row */
+  .source-of-truth ul:nth-of-type(2) > li:nth-child(2),
+  .source-of-truth ul:nth-of-type(2) > li:nth-child(3) {
+    display: none !important;
+  }
+
+  /* Collapse the second list wrapper so it leaves no trailing gap */
+  .source-of-truth ul:nth-of-type(2) {
+    display: contents !important;
+  }
+
+  /* Place the 08 March calendar image cleanly in the top-left slot above Take notes and left of Create tasks */
+  .source-of-truth ul:nth-of-type(2) > li:nth-child(1) {
+    position: absolute !important;
+    top: 7px !important;
+    left: 0 !important;
+    z-index: 20 !important;
+    width: 236px !important;
+    height: 236px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    pointer-events: none !important;
+  }
+
+  .source-of-truth ul:nth-of-type(2) > li:nth-child(1) > img {
+    width: 236px !important;
+    height: 236px !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .source-of-truth .container-wide {
+    max-width: 768px !important;
+  }
+
+  .source-of-truth ul:nth-of-type(2) > li:nth-child(1) {
+    top: 5px !important;
+    left: 0 !important;
+    width: 208px !important;
+    height: 208px !important;
+  }
+
+  .source-of-truth ul:nth-of-type(2) > li:nth-child(1) > img {
+    width: 208px !important;
+    height: 208px !important;
+  }
+}
+
+main > section:not(.hero):not(.stay-productive):not(.work-together):not(.sync-with-github):not(.source-of-truth):not(.knowledge) {
+  order: 3;
+  padding-top: 120px !important;
+  padding-bottom: 120px !important;
+}
+
+main > section.sync-with-github {
+  order: 4;
+  background: #111111 !important;
+  padding-bottom: 72px !important;
+}
+
+.sync-with-github > div > ul,
+.sync-with-github ul.gird {
+  display: none !important;
+}
+
+body > header a[href='/login'],
+body > header a[href='/signup'],
+body > header a[href='/#community'],
+body > header a[href='/#support'],
+body > nav a[href='/login'],
+body > nav a[href='/signup'],
+body > nav a[href='/#community'],
+body > nav a[href='/#support'] {
+  display: none !important;
+}
+
+footer {
+  position: relative !important;
+  bottom: auto !important;
+  background: #111111 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero > :not(.hero-video-carousel):not(.hero-video-fade) {
+  display: none !important;
+}
+
+.hero::before,
+.hero::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Compact top carousel built from the work-together video stage, dark architectural waves, and styles. */
+.hero .hero-video-carousel {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 700px);
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.hero .hero-video-stage {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+}
+
+.hero .hero-video-waves {
+  position: absolute;
+  left: -69.792%;
+  top: -69.136%;
+  aspect-ratio: 1.62025;
+  width: 222.222%;
+  max-width: none;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero .hero-video-waves video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.78;
+  filter: invert(0.96) hue-rotate(180deg) contrast(1.08) brightness(0.84);
+}
+
+.hero .hero-video-waves::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 66% 60% at 50% 50%,
+    rgba(9, 10, 12, 0.12) 0%,
+    rgba(9, 10, 12, 0.62) 56%,
+    #090a0c 84%
+  );
+  pointer-events: none;
+}
+
+.hero .hero-video-frame {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.72),
+    0 0 56px rgba(61, 126, 255, 0.18),
+    0 0 0 1px rgba(255, 255, 255, 0.16);
+  background: #0d1117;
+}
+
+.hero .hero-video-stage > .pointer-events-none {
+  z-index: 2;
+}
+
+.hero .hero-video-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero .hero-video-fade {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 56px;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(9, 10, 12, 0), #090a0c);
+}
+
+/* Floating outline community buttons on the left side of the video player */
+.hero .hero-social-rail {
+  position: absolute;
+  right: calc(100% + 18px);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.hero .hero-social-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  text-decoration: none;
+  outline: none;
+  transition:
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.hero .hero-social-item svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+  flex-shrink: 0;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero .hero-social-item:hover,
+.hero .hero-social-item:focus-visible {
+  transform: translateX(-2px) scale(1.06);
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.48);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+.hero .hero-social-item:hover svg,
+.hero .hero-social-item:focus-visible svg {
+  transform: scale(1.06);
+}
+
+.hero .hero-social-tooltip {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  opacity: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 7px 11px;
+  border-radius: 10px;
+  background: rgba(9, 11, 16, 0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.58);
+  white-space: nowrap;
+  text-align: left;
+  transition:
+    opacity 160ms ease,
+    transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero .hero-social-tooltip-title {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.hero .hero-social-tooltip-sub {
+  font-size: 11.5px;
+  font-weight: 300;
+  line-height: 1.25;
+  color: #9ca3af;
+}
+
+.hero .hero-social-item:hover .hero-social-tooltip,
+.hero .hero-social-item:focus-visible .hero-social-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+@media (max-width: 1279px) {
+  .hero {
+    padding: 80px 24px 36px !important;
+  }
+  .hero .hero-video-carousel {
+    width: min(100%, 640px);
+  }
+  .hero .hero-social-item {
+    width: 38px;
+    height: 38px;
+  }
+  .hero .hero-social-item svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .hero {
+    padding: 76px 20px 30px !important;
+  }
+  .hero .hero-video-carousel {
+    width: min(100%, 540px);
+  }
+  .hero .hero-video-stage,
+  .hero .hero-video-frame {
+    border-radius: 8px;
+  }
+  .hero .hero-social-rail {
+    right: calc(100% + 14px);
+    gap: 8px;
+    padding: 0;
+  }
+  .hero .hero-social-item {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+  }
+  .hero .hero-social-item svg {
+    width: 17px;
+    height: 17px;
+  }
+  .source-of-truth {
+    padding-top: 84px !important;
+  }
+  main > section:not(.hero):not(.stay-productive):not(.work-together):not(.sync-with-github):not(.source-of-truth):not(.knowledge) {
+    padding-top: 84px !important;
+    padding-bottom: 84px !important;
+  }
+  main > section.sync-with-github {
+    padding-bottom: 56px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    padding: 74px 14px 26px !important;
+  }
+  .source-of-truth {
+    display: none !important;
+  }
+  .knowledge {
+    margin-top: 0 !important;
+    padding-top: 56px !important;
+  }
+  main > section:not(.hero):not(.stay-productive):not(.work-together):not(.sync-with-github):not(.source-of-truth):not(.knowledge) {
+    padding-top: 64px !important;
+    padding-bottom: 64px !important;
+  }
+  main > section.sync-with-github {
+    padding-bottom: 48px !important;
+  }
+  .hero .hero-video-carousel {
+    width: min(100%, 440px);
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero .hero-video-stage,
+  .hero .hero-video-frame {
+    border-radius: 7px;
+  }
+  .hero .hero-video-fade {
+    height: 32px;
+  }
+  .hero .hero-social-rail {
+    position: static;
+    transform: none;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+    margin-top: 14px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+  .hero .hero-social-item {
+    width: 38px;
+    height: 38px;
+  }
+  .hero .hero-social-item:hover,
+  .hero .hero-social-item:focus-visible {
+    transform: translateY(-2px) scale(1.06);
+  }
+  .hero .hero-social-tooltip {
+    display: none;
+  }
+}

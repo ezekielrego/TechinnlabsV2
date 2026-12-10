@@ -1,0 +1,5 @@
+# Preserve frozen response bodies and metadata byte-for-byte.
+public-assets/** -text
+*.glb binary
+*.bin binary
+*.webp binary

@@ -1,0 +1,26 @@
+@font-face{font-family:Nunito;src:url('/dev2/nunito.ttf') format('truetype');font-style:normal;font-weight:200 1000;font-display:swap}
+body,body *{font-family:Nunito,ui-rounded,system-ui,sans-serif!important}
+.hero video,.hero .ghost-hero,.hero::before,.hero::after{display:none!important}
+.hero > div:has(> video){visibility:hidden!important}
+.hero{height:800px!important;min-height:0!important;padding-top:180px!important}
+.hero > .container > h1{max-width:48%!important;font-size:clamp(48px,4.7vw,72px)!important;font-weight:800!important;letter-spacing:-.045em!important;line-height:1.08!important}
+.hero > .container > p{max-width:43%!important;font-weight:500;line-height:1.6!important}
+.hero .milky-hero-stage{position:absolute!important;left:auto!important;right:4%!important;top:185px!important;bottom:auto!important;width:48%!important;height:auto!important;margin:0!important;transform:scaleX(-1)!important}
+.hero > .hero-dish-boundary{z-index:26}
+@media(max-width:1023px){
+ .hero{padding-top:145px!important}
+ .hero .milky-hero-stage{top:220px!important;width:51%!important;right:1%!important}
+ .hero > .container > h1{font-size:48px!important}
+}
+@media(max-width:767px){
+ .hero{height:950px!important;padding-top:112px!important}
+ .hero > .container > h1{max-width:100%!important;font-size:44px!important}
+ .hero > .container > p{max-width:100%!important;font-size:17px!important}
+ .hero .milky-hero-stage{top:420px!important;right:4%!important;width:92%!important}
+}
+.dev2-clock-holder{overflow:visible!important;border-radius:0!important;height:460px;transform:translateY(-65px)}
+.ghost-footer{position:absolute;inset:0;opacity:0;transition:opacity 1s;mask-image:radial-gradient(ellipse 52% 53% at 50% 43%,#000 34%,transparent 100%)}
+.ghost-footer.ghost-ready{opacity:.8}
+.ghost-footer canvas{width:100%;height:100%;display:block}
+@media(max-width:767px){.dev2-clock-holder{height:300px;transform:translate(-50%,-55px)!important}}
+.dev2-clock-holder > video{display:none!important}

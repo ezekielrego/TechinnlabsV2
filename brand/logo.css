@@ -1,0 +1,4 @@
+header a[href="/"]:has(> img) {display:flex;align-items:center;justify-content:center;flex-shrink:0;width:72px;height:48px;}
+header a[href="/"] > img {width:72px;height:48px;object-fit:contain;opacity:0;transition:opacity .2s ease;}
+header a[href="/"] > img[src*="/brand/"] {opacity:1;}
+@media(max-width:767px){header a[href="/"]:has(> img),header a[href="/"] > img{width:64px;height:44px;}}

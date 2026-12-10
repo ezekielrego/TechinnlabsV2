@@ -1,0 +1,6 @@
+{
+  "name": "Techinn Labs",
+  "description": "Techinn Labs landing page with interactive Milky headline and 3D particle Ghost character.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

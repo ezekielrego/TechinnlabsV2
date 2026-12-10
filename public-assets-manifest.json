@@ -1,0 +1,1234 @@
+[
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftasks-mobile.abb306cb.jpg&w=640&q=100",
+    "key": "0222c753f195cd41f645ab972960e758e65446df5ff88082ef53b63f69810996",
+    "content_type": "image/jpeg",
+    "bytes": 15330,
+    "sha256": "b39ed1cabe7e9696974330aa04d3ee3babae5bc502e7a5e12ee8d0bafa7da091"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/9191-22e0d8ea95b5223e.js",
+    "key": "034ff5620392753e5eb960fdab829e6e817e3a965bae24a37dae9133f246c8b0",
+    "content_type": "application/javascript",
+    "bytes": 9231,
+    "sha256": "e19e7b6a4391a5e1e7c1a816ecb3d117fc7d5bb820dbc0808042358687a5adb7"
+  },
+  {
+    "url": "https://huly.io/videos/cta/clock.webm?updated=20240531154316",
+    "key": "0516918af92650c331fad2ff59d7ca5845c366dbccd0171f729b87987058b643",
+    "content_type": "video/webm",
+    "bytes": 5196595,
+    "sha256": "64047061cc233fa94ebf92705eded846442a45d3e662149d38e8df3004284e52"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcollab.aa5fcd89.jpg&w=384&q=100",
+    "key": "070c8762413d13048b9c1453d234933e9f53c42eda2889d01471cc73394a086b",
+    "content_type": "image/jpeg",
+    "bytes": 26909,
+    "sha256": "5bd5d2da704a0a15d6bb85d205a04ccd92a722dade95e20b7c95d1dc217ba9fb"
+  },
+  {
+    "url": "https://huly.io/_next/static/rive.b8b719dae3c2060a.wasm",
+    "key": "0750a52fb795cb1e28f073928907fd9adfa5fb5ff5fe82a5671d28251e4f90cb",
+    "content_type": "application/wasm",
+    "bytes": 1065892,
+    "sha256": "3e807fd0c74477053b513ba599da1be57062332d4c88b352dd9a5bd58f2420db"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/21350d82a1f187e9-s.woff2",
+    "key": "09876d17eb5fd7236e671d7c92aca2adb667989d6fa970de056f2968658c36f7",
+    "content_type": "font/woff2",
+    "bytes": 18744,
+    "sha256": "aebf2ab4a4ce6810d73c1ac7be7cafb4e5ec4cee2d6db5fb3e09691747ec4bd6"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbillboard.a71a6e72.jpg&w=1920&q=75",
+    "key": "0a6e486cadf423945423d26bd3821e7510209ed5352948357945b3ec1669f184",
+    "content_type": "image/jpeg",
+    "bytes": 150103,
+    "sha256": "28f42d64b1f8838675a584fb6503dfe5791e9754c5ffa59d8ae62c9ca1625603"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flines-bg.dffccec4.png&w=1200&q=75",
+    "key": "0a7c84155d19742e27999e99789bbefcd3daaef583636e1103b780f142e969a0",
+    "content_type": "image/png",
+    "bytes": 194228,
+    "sha256": "c539563e00654d60f9fde9cb1ce322c7e2814130e66d60f2dc02588794fbc1e1"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/c92e08b531692979-s.p.woff2",
+    "key": "0b87ca4ef98a8ce508db44f9db32eeef1a18242f42656783e1c79756c3a6af89",
+    "content_type": "font/woff2",
+    "bytes": 44228,
+    "sha256": "cdca7f1a4e554fa2ab47896442bd6c7652d593f1814fb384b0c49d44e9ca26e5"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpm-mobile.39d0b377.jpg&w=640&q=100",
+    "key": "0bcaf0b511320f2bc34cd4ac9109987788ca7802d621263484c1a13a3d052c8f",
+    "content_type": "image/jpeg",
+    "bytes": 22535,
+    "sha256": "be343521ffc7efb9a31041214b68d25cb1ac4e247c13523d142935db5057450b"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/work-together/waves.webm?updated=20240524151254",
+    "key": "0ec6781c25df5aaebbd4a0d1cf476e0c70cb977882683872b07d4a77ab3eb0cf",
+    "content_type": "video/webm",
+    "bytes": 3995953,
+    "sha256": "33c1c6fc9a67f6b619c373cde286d1c18c09444d195e6ad9f2dbe5c8f35acc41"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/hero/hero.webm?updated=20240607144404",
+    "key": "0f08ac4724ffbfddf2ab5f8ccf89876e71a7f087ed0997345c5f552cc731e964",
+    "content_type": "video/webm",
+    "bytes": 3362481,
+    "sha256": "c2fcfbdcfb3ff5a7d7bdc2a630e19428bf3e2920f03796ae3ac7cc1c8103635a"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/acc679e7dd004cb2d74880878f988fd1.svg",
+    "key": "0f53ef5af69895e0b1996543df5270b32c0a7e860497b5624cdba5713c0e4f44",
+    "content_type": "image/svg+xml",
+    "bytes": 1278,
+    "sha256": "e3c46688f93696f94169bbd32378a3feb39ff91cd5cbb6c93f418657c422cff6"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-illustration.7100a376.jpg&w=2048&q=75",
+    "key": "104954a8c13588320c3344e74edb6b02cb9ad4688e0cc6deff7f710b277ce148",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/df0a9ae256c0569c-s.woff2",
+    "key": "117db53d64165a03b542d688688ccd89e88116ea071ab3d96be171d2a2d8e138",
+    "content_type": "font/woff2",
+    "bytes": 10280,
+    "sha256": "8db00ff46c67b22cda8bed865acf7077651cac8d2841d5b40980556b48961931"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvideo.e4ea1f4b.png&w=48&q=100",
+    "key": "12727d90a18a9cf4e8eb3c9f73baaec470bae23ff3372023408003b49587a17c",
+    "content_type": "image/png",
+    "bytes": 2491,
+    "sha256": "0a0c04fc799514a60bb95f35cfdce42361919fa63fda0024664c3b80e77936c7"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/blue-pin-image.bb230dcd.jpg",
+    "key": "1315b7de48f551b56fc7bc51336f7063cad27cb11b371f7c7a543e83ce7ba1f4",
+    "content_type": "image/jpeg",
+    "bytes": 5356,
+    "sha256": "338588fa692c9efca06015a18fa027e82fd38b639e09cf91513a3820ddc2b4a6"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fplan-work-mobile.d9e8f583.jpg&w=384&q=100",
+    "key": "136f8ab8e374233303c21b6554030c4d2332c84491a97f574461ef03fce1ce1c",
+    "content_type": "image/jpeg",
+    "bytes": 14691,
+    "sha256": "43e5f48220a5eb8c594abe019cb03a41671c56af6029d1f587a7219d412ef572"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/calendar.74569b09.png",
+    "key": "138ff46cd976cfd1545d519561d186b999d008af749b6c78a5a37efe64807fa8",
+    "content_type": "image/png",
+    "bytes": 160737,
+    "sha256": "15bbd5a90b1c8014e3bc6d6770a1b91f9d0c51678aa2b19ec47cd0e30666bc8f"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/work-together/call.m3u8?updated=20240531133244",
+    "key": "13beae7a88030844ef4dd7d63273215ed5eb3c2525cb33a2357734e7577e571d",
+    "content_type": "application/vnd.apple.mpegurl",
+    "bytes": 288,
+    "sha256": "8bfc9d944ee649ab47ee2dca7b9b6f08bc6d7048b603fbc5176ab36922988a01"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/work-together/call3.ts?updated=20240531133244",
+    "key": "1698ae0f5473dc1d1b05d96811589197a8cdaa1c65c4870836c41e002685cace",
+    "content_type": "video/mp2t",
+    "bytes": 1857628,
+    "sha256": "c8f188429dcf6aeeb28607b2ba78d02903224b6dfcd32a3187ab436e1f5ff09c"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/d97ea0940c0302a26ddd7c1b56cf3346.svg",
+    "key": "18b24ecbc7e3bb8d91744963226417d91e5a840344f32148c280f9059aae4b19",
+    "content_type": "image/svg+xml",
+    "bytes": 996,
+    "sha256": "ca52e6c44830e28b9cfe9e84c7e2d38f2c6ce2c428a3562efc47bda2a9c42690"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/a9e4747bda76748fc7fdd910aa2ed0e1.svg",
+    "key": "196959234dffe809917a4c3f033f3f10e18216066a259a57cf6cd96507fb87c9",
+    "content_type": "image/svg+xml",
+    "bytes": 946,
+    "sha256": "a8020b19f455b7714129d745ac028ceea67cddefc7f9b9241b5f2f825b74d1fd"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/sync-with-github/glow0.ts?updated=20240604172522",
+    "key": "19b1252be746d80c91534a57b269a44d09e72aa8df718724c0e94e492a0b9a6b",
+    "content_type": "video/mp2t",
+    "bytes": 3462584,
+    "sha256": "6fc4e0d7fe7f41aa9c9ba9d90c63536443cb4f70d822a3a6a3f0cb5ca8428587"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/fd9d1056-42441f306eea77fa.js",
+    "key": "1cdb7f3731dda9e61ec1d8dc5aea0e9e455a81f0653603a45ab34608ea333287",
+    "content_type": "application/javascript",
+    "bytes": 172834,
+    "sha256": "da5aae89949f6c8fa05f88f84d6e0948c2cbfc3e5286ac327605a91725eb4f2f"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/dd5884a192d875e57571a1a449d66e6a.svg",
+    "key": "1ebf9db6cb6f49a10bf68ea8ef4725200e364c27f216cf96b061ceca946bdce2",
+    "content_type": "image/svg+xml",
+    "bytes": 1094,
+    "sha256": "479749b9a33ca649fc438e96c51e2512560167eb0241e3ec00bfac8ab1dc79ee"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/stay-productive/waves.webm?updated=20240527164544",
+    "key": "1f7c20f9018219dd94a4ae804a644fa188e4b2eace376738a884dbfc6295834d",
+    "content_type": "video/webm",
+    "bytes": 1339088,
+    "sha256": "58fff6061b19e5006725674b591bb68be7ec962111f92080b10b61c02cb1e944"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/pm-mobile.39d0b377.jpg",
+    "key": "1f7e5aceb29a107157983289544f8bef372abc81aaf6e8bf13cb8e893adc22a7",
+    "content_type": "image/jpeg",
+    "bytes": 22535,
+    "sha256": "be343521ffc7efb9a31041214b68d25cb1ac4e247c13523d142935db5057450b"
+  },
+  {
+    "url": "https://huly.io/_next/static/css/256cc48a980f9a66.css",
+    "key": "20af96ccf1240282a8b337d4eb43dc0d9190b62dce6df2b7d867dab73017c36c",
+    "content_type": "text/css; charset=utf-8",
+    "bytes": 3516,
+    "sha256": "1428fddf4d8020f537c427f75e1521931fcb8edada03973b23a6b28d66a065e3"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/teammates-mobile.8dc948be.jpg",
+    "key": "24b60a8373115d56db4bcd5722fd39a660ef02359e92813ffe0d7ed573643d14",
+    "content_type": "image/jpeg",
+    "bytes": 17621,
+    "sha256": "e025610c0d245505dc5cd7f2c26a2082f56f5e0050ae475ca3f66868d1e70032"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/work-together/call1.ts?updated=20240531133244",
+    "key": "267d4cafd4c485dd874e3d7ff52cf8ff07a6475220809653ecece5bab60ee526",
+    "content_type": "video/mp2t",
+    "bytes": 1938656,
+    "sha256": "9084a573a7045ba3318fd597c61d51cb8e6534d2b421ba17b9203f580384a258"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/658-cb0ba4330187c238.js",
+    "key": "26937cf9799e355a06d72b6f660bbafa7b2a92cbec1fbd0dcb55d57bc3a5102f",
+    "content_type": "application/javascript",
+    "bytes": 23022,
+    "sha256": "5765f68294373bf780a82729e03d57cd2f5190104cc6159367bb29e10955a570"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/31a95ab2-aea39ce871d92081.js",
+    "key": "2b30f8cab7cc9478ba9c2ca0e5cc13346611a2a30276f0aaab22068edc71f364",
+    "content_type": "application/javascript",
+    "bytes": 293322,
+    "sha256": "dcc7a07302185a4d77b6965f4891e41ba413940032e071258ec48541d25f206c"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/work-together/call0.ts?updated=20240531133244",
+    "key": "2b6fca09f50420a63b7b90b879057ca1033dc8f29ea0fdf41d2911eeb77b835f",
+    "content_type": "video/mp2t",
+    "bytes": 2042620,
+    "sha256": "8046fa5a77ae96ffc71a6bf738c16f344f12c8a0a09979d515a91bee876bcdb7"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/video.e4ea1f4b.png",
+    "key": "2bf155ff7f2f1c8eba04cccdae1d0deb20d99459f7c49135525e5c44c2eb0653",
+    "content_type": "image/png",
+    "bytes": 2491,
+    "sha256": "0a0c04fc799514a60bb95f35cfdce42361919fa63fda0024664c3b80e77936c7"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcollab.aa5fcd89.jpg&w=640&q=100",
+    "key": "2c4fe7eb4693a6f9c9825d64b1382017920cfc3e68d1bdb6c85f8709d941d5e5",
+    "content_type": "image/jpeg",
+    "bytes": 26909,
+    "sha256": "5bd5d2da704a0a15d6bb85d205a04ccd92a722dade95e20b7c95d1dc217ba9fb"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/c5fe6dc8356a8c31-s.woff2",
+    "key": "332384b236da1ac832091a0bd5643541c266221a0967cd0745df8288ebb247e4",
+    "content_type": "font/woff2",
+    "bytes": 11272,
+    "sha256": "a2e2c783ca6f9c20486e81e72a279203e86730bbf8f01ff6a5ee9dbd09e1c271"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon-256x256.png",
+    "key": "33be232ead4f9259360335353bb0d5355c94f3b8623020e2f05190ccd021ee53",
+    "content_type": "image/png",
+    "bytes": 1302,
+    "sha256": "b36b46df20025e4298cdd407ec0e70195ce720d4f0afb1d2679db3b97e61ff89"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon.png",
+    "key": "359c0e21c2c202d2586b53e93bc3c735d0ecb18780f2a1e3fef7673e008664cb",
+    "content_type": "image/png",
+    "bytes": 2506,
+    "sha256": "a44c4c16570352e06299ba706f1c1e44763b571badd7aeced05caddc5818631e"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpm.57044e5b.jpg&w=640&q=100",
+    "key": "35c92eb63daaa6a6dd4323faa5ed7ee64274757bd41041d9dfcde751fccb1227",
+    "content_type": "image/jpeg",
+    "bytes": 27966,
+    "sha256": "992d835efda8b70b09d2c2483c478d9ba839acf116dfae9cd38633c65bbb46a6"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/sync-with-github/glow.mp4?updated=20240604172522",
+    "key": "37ce4eedcb5de9ef353110a340feece3e66e83f53e6ccb5e6d60ce6e0725d0bf",
+    "content_type": "video/mp4",
+    "bytes": 9619780,
+    "sha256": "d6d442cd312c276cf3bfda9945b984cac83f2bfe6a434c69ae25e9a9c1fcf6a7"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/stay-productive/waves.mp4?updated=20240527164544",
+    "key": "38da599c38b226df8dfe295776c3226751a300217e1840aba91f884b7f0201f7",
+    "content_type": "video/mp4",
+    "bytes": 915199,
+    "sha256": "8301a26f6f783bbd05f33dc3c85b2ebf952f475e523c706c5532a1d6e8885904"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/tasks-mobile.abb306cb.jpg",
+    "key": "3a3b32b1ef0094ce02360db5515612773c981574994367d63daedf0df68f1aa3",
+    "content_type": "image/jpeg",
+    "bytes": 15330,
+    "sha256": "b39ed1cabe7e9696974330aa04d3ee3babae5bc502e7a5e12ee8d0bafa7da091"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcustomize.03200dd0.png&w=48&q=100",
+    "key": "3aa0c0c02305bdb1f3609583205117cad0449e9202f10a369d8af03201d21440",
+    "content_type": "image/png",
+    "bytes": 3145,
+    "sha256": "436b3022a7f33b6449216cd90f98efd5cc2bc455d34be4c1a8b228776208c63b"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon-72x72.png",
+    "key": "3d7b107ce8cddec87547e777827f5da5e875b3d733db8a7824884138af41f855",
+    "content_type": "image/png",
+    "bytes": 573,
+    "sha256": "54dda9147a0adba38c40ad106d59c36c5232ea30229a1262204a9eda42e7e8c0"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/app/%28website%29/layout-8244eaec6a9a7980.js",
+    "key": "3f0c5796500ceb468758c599350439bcf68bef335f1629c44276b61aef6371f1",
+    "content_type": "application/javascript",
+    "bytes": 10620,
+    "sha256": "38b3a54c0954ea76509924112772caa78f9c3afd74a159868db300423c81442f"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-illustration.7100a376.jpg&w=1200&q=75",
+    "key": "407b121086f7829591f005fdf41ed50aa9f61e5818f043ff551b0f27677b1f23",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftasks-notes.69743ddd.png&w=640&q=100",
+    "key": "41b7215631185a384b09e05961a654dd33830628aaf8b44e44a56f4edbb832a8",
+    "content_type": "image/png",
+    "bytes": 336195,
+    "sha256": "164b7756298cec85fca5bb5752b14e93af3610efdba40bcaf841ba8cd23747a0"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/customize.03200dd0.png",
+    "key": "4318d36ca4ed88f8f31d99f58005ec70fd1183f24167197583d6799dd5f48e32",
+    "content_type": "image/png",
+    "bytes": 3145,
+    "sha256": "436b3022a7f33b6449216cd90f98efd5cc2bc455d34be4c1a8b228776208c63b"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/4d5dd04473e9f2ebc5c49291c1f73681.svg",
+    "key": "455cf8974728407b6268845cb2cc335077deec844875477f7de051f7534cf200",
+    "content_type": "image/svg+xml",
+    "bytes": 4270,
+    "sha256": "6e7c37648c8bd3c1774ceba13b9422effca5fcd2253110bf4f2b17a9af672624"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/6172-98c0a20163a01ca3.js",
+    "key": "46c47dda56f3185d1a21447f534932c4c75b43cbd0a148e2e5e0a916339e756f",
+    "content_type": "application/javascript",
+    "bytes": 5876,
+    "sha256": "e8868d0d4c5afae89c3521c8d9aaaa0febd92454f3e98db5e239206bee23aeb7"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/work-together/call.mp4?updated=20240530105029",
+    "key": "47b0f368864d2fb18a27f94eacdee48e8713d4b6f79f3fc9ddaed22a8c5ed54c",
+    "content_type": "video/mp4",
+    "bytes": 7722872,
+    "sha256": "ca14d913ff148cac2853c72a1ac93e00dc3b4a55caece321c9a8963f27622f9a"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcollab-mobile.a7137137.jpg&w=384&q=100",
+    "key": "47cbc42bfa6f7fbcedcacc41415f4ae3a88de0778527c8bde4eaee220366488e",
+    "content_type": "image/jpeg",
+    "bytes": 22663,
+    "sha256": "8061e05cdb4121694381e4dd78831fa95795f6fd43bdbd8981312482df310493"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon-48x48.png",
+    "key": "4804d809c23d44af5b903d2c63f3536b97a307d7f7dcad0874073119958a0406",
+    "content_type": "image/png",
+    "bytes": 234,
+    "sha256": "e39b96b5b5efdbb47d2b0763d72d9de2114c69de612564516dacb1760186c537"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcta-illustration-mobile.621dcd29.jpg&w=1920&q=100",
+    "key": "4904ffa8ab7464b32e50d04a3a0b50bd5ae86486353b0ec9b1f94fba2ec9f849",
+    "content_type": "image/jpeg",
+    "bytes": 34351,
+    "sha256": "be657704857bc9eecdca0053e4f4fbc790833b95b53fe1f6ab5e2eed4329f186"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fblue-pin-image.bb230dcd.jpg&w=96&q=75",
+    "key": "4a9d43ff68c07f6549a44cad1c336581e4f95ac8d9d9cb2d95b3a89a3c3e9f72",
+    "content_type": "image/jpeg",
+    "bytes": 3510,
+    "sha256": "6c22c98690e68bdb7e612617f41883f68c166e6f5c5135095be42ef884dae7e7"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalendar.74569b09.png&w=640&q=100",
+    "key": "4ab728c8ff2c73b6fb25977bdf9339fdec08bbf84220d8f9b9f53948082731e5",
+    "content_type": "image/png",
+    "bytes": 160737,
+    "sha256": "15bbd5a90b1c8014e3bc6d6770a1b91f9d0c51678aa2b19ec47cd0e30666bc8f"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fblue-pin-image.bb230dcd.jpg&w=256&q=75",
+    "key": "4abf305e09271b5d1f1bc478f4ea47a53d248335451680617866aaa93883871c",
+    "content_type": "image/jpeg",
+    "bytes": 3510,
+    "sha256": "6c22c98690e68bdb7e612617f41883f68c166e6f5c5135095be42ef884dae7e7"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/1b0b3615811be75b-s.p.woff2",
+    "key": "4ae89af964524f3b85df21a8fefa49252b11cef58d5be484cc446500c6179983",
+    "content_type": "font/woff2",
+    "bytes": 34020,
+    "sha256": "e0dfe2c39f64981559bb553e8fa0246d89a4119e8d292c67f2498a890f25c875"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/9d5c77b6877e0fb053b9e6a6c6e031fe.svg",
+    "key": "4b69804c8b20c8a5286b69b6126106eaa7dd7d0b7650186b647e2905be2319b6",
+    "content_type": "image/svg+xml",
+    "bytes": 910,
+    "sha256": "036d2778b06657d258b1bf008592e30788c8ea8ef4fe0262981d2444af4284db"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/8e9860b6e62d6359-s.woff2",
+    "key": "4c944ee1d784edddb7ab90b22e84d092aad01099b8482bfe55131235320487ac",
+    "content_type": "font/woff2",
+    "bytes": 85272,
+    "sha256": "a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/collab-mobile.a7137137.jpg",
+    "key": "505bf6efc26e796f9a6542340cd3c9e3f639794982e2bfab35eccb9f1cc62051",
+    "content_type": "image/jpeg",
+    "bytes": 22663,
+    "sha256": "8061e05cdb4121694381e4dd78831fa95795f6fd43bdbd8981312482df310493"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/93e08622f4a0bbef839d81e681f8bba7.svg",
+    "key": "507ced91475ce2978487dbff0b79adc5a42a330219d24a1398d030bea576313e",
+    "content_type": "image/svg+xml",
+    "bytes": 534,
+    "sha256": "a795fc09fe223a16b747100180cfec1369a0553dd3b1c78d40d2807e8e061eed"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftasks-notes.69743ddd.png&w=1080&q=100",
+    "key": "514c13155cc33636f34fc303f984cb27ef92aa755455adf3d670b5f82609d2a8",
+    "content_type": "image/png",
+    "bytes": 336195,
+    "sha256": "164b7756298cec85fca5bb5752b14e93af3610efdba40bcaf841ba8cd23747a0"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpm.57044e5b.jpg&w=1080&q=100",
+    "key": "51e14155f8c9c233eb3e92c1d6f01ef59fc323450b7d5c16208d3c1199ebffbb",
+    "content_type": "image/jpeg",
+    "bytes": 27966,
+    "sha256": "992d835efda8b70b09d2c2483c478d9ba839acf116dfae9cd38633c65bbb46a6"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/4471f334ae899aaa11c9921e0d3e65bc.svg",
+    "key": "535b7cfa44447ad38ad79880cd3f4e19b2efa26241a21d3fbcb6bcacdfd23a21",
+    "content_type": "image/svg+xml",
+    "bytes": 898,
+    "sha256": "f3fdc4844af07b9b4f2132b623bb06feedb64740602b5a85b133558f262509bc"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/97e21ae98ab58474a251361eee0aa8c0.svg",
+    "key": "53b878208457f529c131cd8c8b1750b9a5b7e22b00f74b649229e2b15099416c",
+    "content_type": "image/svg+xml",
+    "bytes": 932,
+    "sha256": "1661fb0a981655549336a667f3456464e82f9ecaf36c883f4e45e1df591f584a"
+  },
+  {
+    "url": "https://huly.io/videos/cta/clock.mp4?updated=20240531154316",
+    "key": "59808b737ba02e4d59d0015db0c44ccdf6061603d1476f5714e2bc41058a8d48",
+    "content_type": "video/mp4",
+    "bytes": 2352064,
+    "sha256": "a5f9dbc4e4516dc158727bc337e221a0b879e6814728630e6403ce1292800487"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/e8b276476c0ac6fa-s.p.woff2",
+    "key": "59b84d9827dabb4b70b6165797a7ae20e1cdb544f0ed1e2e8a09a1b803660261",
+    "content_type": "font/woff2",
+    "bytes": 33600,
+    "sha256": "68bf51c73395f8d4485ae10c5c475e48c32a9ebbccb58f38a3e0d4d2909625d3"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fplan-work.26bcf442.jpg&w=640&q=100",
+    "key": "59eaec33f5b1dae52025bb6b11154f3fb2f997130180bce84022d29b9237ea65",
+    "content_type": "image/jpeg",
+    "bytes": 15710,
+    "sha256": "f56fb484c8e4cca68450e9343aa12e2d126108f6bb05a6623fbe60a78e4e8e2a"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcta-illustration.8178f665.jpg&w=3840&q=100",
+    "key": "5ba35a0982e1c0de53c71ee4c7fffc76e3a4d761d2dba44128e252dec9d15768",
+    "content_type": "image/jpeg",
+    "bytes": 118296,
+    "sha256": "b78790d56b1964b63f0642d9b9373fb77bd99a98bd73128b19c9d4b212522cc5"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js",
+    "key": "5bc30dfab972819b5c6c76cfc2b3638bf995c0d7a990ebf61a4ccd283b22f586",
+    "content_type": "application/javascript",
+    "bytes": 91381,
+    "sha256": "e903cec1d59e0157bcc7e4ac883ae6f866babb60e4aa01b9485aa096b9722200"
+  },
+  {
+    "url": "https://huly.io/images/social-previews/index.jpg",
+    "key": "5c8b89acd4fabfa794d2dc61dda8f5c1d318140051d88f7f4b72a70b485270ab",
+    "content_type": "image/jpeg",
+    "bytes": 72469,
+    "sha256": "9b101475123f6969ce6fb84c62d482c2e056d0c71b748c9ebbc796be7cb95b2d"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fteammates-mobile.8dc948be.jpg&w=640&q=100",
+    "key": "5d065b73dfb752d2dc1708e84bb78df728b5cc06c6b7b67138135d62a0051563",
+    "content_type": "image/jpeg",
+    "bytes": 138738,
+    "sha256": "5cd89a5f157d840a94c7ca00fdfe311f98f1d6478607c379604c499a76c7bbbb"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-illustration.7100a376.jpg&w=828&q=75",
+    "key": "5e5745c67b5dda0e443a983ab885f80950824f3d5ddf629bedf564ae1e2accc7",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/hero/hero.mp4?updated=20240607144404",
+    "key": "5f875b040191a26463fedfd494d6274cc04929375f24d334f43f247722f95993",
+    "content_type": "video/mp4",
+    "bytes": 3397434,
+    "sha256": "08f8731ec9ba5e5aebf1133cdd96c4010284e8c2bd4ba587aae0fa261bc1b186"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fteammates.c5a8e1bf.jpg&w=640&q=100",
+    "key": "6006159709c6d780d8b71e2379c36c4d82091b14e208375e67a8ead4073ac29a",
+    "content_type": "image/jpeg",
+    "bytes": 32640,
+    "sha256": "40b5e9f52b95c7cb79cd15eb88a171e4bdf9172d80d2cd91400a8e066f723d6f"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/5223-a8eb9ba4749e8811.js",
+    "key": "640eb29c86589b6161ef53f3889c18742a2165a668d9131df5dd012f4952b603",
+    "content_type": "application/javascript",
+    "bytes": 6198,
+    "sha256": "be3d8a37406c45897664f21932931751aa029163de9944a9922f304a7ee76d86"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/tasks-notes.69743ddd.png",
+    "key": "6521ea1aa18aaee58b8ae9497d4cb251454154f6829bd85aa22f8c109c05bcba",
+    "content_type": "image/png",
+    "bytes": 336195,
+    "sha256": "164b7756298cec85fca5bb5752b14e93af3610efdba40bcaf841ba8cd23747a0"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-illustration.7100a376.jpg&w=1080&q=75",
+    "key": "655dcfe6e8f043b7a86d7d15f0b177f7148171a2af441da6338717c83930f9d5",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/451c327bbe05656f879fee8b8cac7a62.svg",
+    "key": "69ed8863a2dd964309c564438ecba94726ba353432721a2d0a5556d878a81165",
+    "content_type": "image/svg+xml",
+    "bytes": 3551,
+    "sha256": "60f4a9bb00c670296dffa4b3ec7cb6a62614901b3a14fb8e35bc5987e7663bad"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/billboard.a71a6e72.jpg",
+    "key": "69eea548bcff0fc8094ab180d6af3e58471a65cddb330c0dded2b34dce18f767",
+    "content_type": "image/jpeg",
+    "bytes": 150103,
+    "sha256": "28f42d64b1f8838675a584fb6503dfe5791e9754c5ffa59d8ae62c9ca1625603"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flines-bg.dffccec4.png&w=640&q=75",
+    "key": "6aa6fa3d348085ac5a2b51fe23b983f4a94e753a638b1eea958cb9e24eebfe1f",
+    "content_type": "image/png",
+    "bytes": 194228,
+    "sha256": "c539563e00654d60f9fde9cb1ce322c7e2814130e66d60f2dc02588794fbc1e1"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/14d7ce3e41dcbb66-s.p.woff2",
+    "key": "6be30bdce6ee1e555e77377c61b8729d4c7640ac74c205bc67de546d3af7aa99",
+    "content_type": "font/woff2",
+    "bytes": 32820,
+    "sha256": "57af4b24ebec585c4104c553bd8e2093790fef53c3e69210d634e18304723bee"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finvite.043fb941.png&w=96&q=100",
+    "key": "6d3ba858c12cfcf52d6ae65855dca89541efc2471281a4a47fd3be5abddb98ef",
+    "content_type": "image/png",
+    "bytes": 3813,
+    "sha256": "f98c2a9aee26672a2611ec60e4f16720d2da064c1add2228b56ed85677d0a7fb"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Forange-pin-image.5c9a9e65.jpg&w=256&q=75",
+    "key": "6d48823435a43717e3e618a7627216748ed7950cc96b290a944a30f8ee964f24",
+    "content_type": "image/jpeg",
+    "bytes": 3847,
+    "sha256": "963a63dabfc61508fcf6d060d07fbfc5d37c941a8cfc895c7d761f53ff02d5a3"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/12b7898bd7ddbbbbcacf68c0f47c7c51.svg",
+    "key": "6d9a5aeebedf7e9a9db95d4a1f2291f606a2fb0820b0a1e8490e4bbf4f634c11",
+    "content_type": "image/svg+xml",
+    "bytes": 3452,
+    "sha256": "b3ab1536e692ca3e232edf5c1844f5c5411498d98afb40b0ac30ff4c8cb1b2e5"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/bf76e631-fe71f9cc7512529d.js",
+    "key": "6eb1ef6b3b96713a183d999bba4ab2193c83edb01c01ae3b255a757c9bcf0657",
+    "content_type": "application/javascript",
+    "bytes": 102993,
+    "sha256": "616c2f0d78ba561f58314a4f7482bdd2922bb120172026eb2448fe030224a05a"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/8173-574bf2ec9c46d25d.js",
+    "key": "71e62cbbd9ffd82592e7d07883e3c37d46d90773096b80b29a6cf698ee05b322",
+    "content_type": "application/javascript",
+    "bytes": 13147,
+    "sha256": "26fd82da47de4caf81178124110365398c204feda50d4a272e25bb46a9830c26"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/11129cb398cec0781980fa6071f63c4c.svg",
+    "key": "73e450f813f277d5ae1a230415d056cf75545c9daee20234329923c9939b92a8",
+    "content_type": "image/svg+xml",
+    "bytes": 53793,
+    "sha256": "5a99df022882ebfaf4f538c4d5e725de55682d73c9bdecbccc1d838fabd2ba9e"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/208fbf2b13b6b83dadeeca849a1dd600.svg",
+    "key": "75f173b34c340fd44cd9ce8eecebdd9c42fd2220749c370cdfa38873798851e0",
+    "content_type": "image/svg+xml",
+    "bytes": 2056,
+    "sha256": "9ba3c7b81364789c292b819cbb697cdb2cd49398a0a96162a8a8597fc9f968b7"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvideo.e4ea1f4b.png&w=96&q=100",
+    "key": "7676057c235887c5f7530cd11cbd29b1f9b33895f9b6d2d58fd8129ee413af19",
+    "content_type": "image/png",
+    "bytes": 2491,
+    "sha256": "0a0c04fc799514a60bb95f35cfdce42361919fa63fda0024664c3b80e77936c7"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+    "key": "7a37a58d50035f4a87da45a439b5d9de219449f7dd845c892927448a5a377f87",
+    "content_type": "font/woff2",
+    "bytes": 48432,
+    "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+  },
+  {
+    "url": "https://huly.io/animations/pages/home/sync-with-github/interface-github.riv?updated=20240603164139",
+    "key": "7acb230bde05e8314800b9cd2c4be33e253f745a2a7204f61231e490dd1277bc",
+    "content_type": "application/octet-stream",
+    "bytes": 983094,
+    "sha256": "d81be5e57ac6ec8678e9ac452ef8dfb768c4b0862e1f852cc3b468ba744516b0"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon-192x192.png",
+    "key": "7b49997f44031b93ef94d1294a50d7a54fcb1fac40d2de44d73d512d58c6bd5f",
+    "content_type": "image/png",
+    "bytes": 895,
+    "sha256": "54dc9519c9aecd057c5bf99bbe3b1adf8b778f22b0074503fd9968d51d39d578"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/3f5fe9b041516a394be6c647da1490f4.svg",
+    "key": "7d1bbea442e7aae1af097c21a35a2877850d2e085b6289a1a4eeb4194165ea13",
+    "content_type": "image/svg+xml",
+    "bytes": 540,
+    "sha256": "052e90e92031e4f1815ca58adb7d8942af39e99c97290f83d82e5d2f80bb825d"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/app/%28website%29/page-f3fa50c91bc3c49c.js",
+    "key": "7d30caeeca7ae5a31b122d6158b51adbee9b07f373b13223c2cfdb599d411777",
+    "content_type": "application/javascript",
+    "bytes": 53383,
+    "sha256": "284c694d0125a337cf6ec7a1c7a7729a0a646ca7f1f334b5ae35cc3d1723d9fd"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/app/(website)/page-f3fa50c91bc3c49c.js",
+    "key": "8528f6d716f4b51e9eeaeda2e2caa56f31313f8d08c3eab82f42a58b483c2d2b",
+    "content_type": "application/javascript",
+    "bytes": 53383,
+    "sha256": "284c694d0125a337cf6ec7a1c7a7729a0a646ca7f1f334b5ae35cc3d1723d9fd"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/3ec2b3159fe89423fa1464d20ffea3b0.svg",
+    "key": "8a5f7ec7803c37e35904242bca0c053faed60477f754ecf559dde476b4db5745",
+    "content_type": "image/svg+xml",
+    "bytes": 719,
+    "sha256": "d16f50cf006dd128deb085567d45f14fadf4a18e4786b0bd52b8257c55f95137"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/teammates.c5a8e1bf.jpg",
+    "key": "8c5c1d5d2bbab0fd6c2f63b825c2e87e636b5ecc9b0a41ffde3f1cea8fde8a8e",
+    "content_type": "image/jpeg",
+    "bytes": 32640,
+    "sha256": "40b5e9f52b95c7cb79cd15eb88a171e4bdf9172d80d2cd91400a8e066f723d6f"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcustomize.03200dd0.png&w=96&q=100",
+    "key": "8f971a79707135a16cb74f2347e8f1c16d73b5a7e76a2f2f208ae6713e4dfe78",
+    "content_type": "image/png",
+    "bytes": 3145,
+    "sha256": "436b3022a7f33b6449216cd90f98efd5cc2bc455d34be4c1a8b228776208c63b"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/2a9e454742efc41c8de5d3889bf55d34.svg",
+    "key": "91632b3328abb258e4ece1e75a7384d86cf3a09dfac2055012b30fcb60a239d1",
+    "content_type": "image/svg+xml",
+    "bytes": 2310,
+    "sha256": "2eab17e5138fac07fa194e33ab0f2fd7ee1d98c95f0925b4404ab732f9bcd969"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/c489348abc0625195334ee5f67ac7de9.svg",
+    "key": "91a480ea5bc1d0e416ce6392c9a234fd6291b0b87162d320039625028b5b1ca6",
+    "content_type": "image/svg+xml",
+    "bytes": 2011,
+    "sha256": "2248f15636d5a5eaa95cf53a6cfb59985b103c3a1ae2835ef6b7c65a22cf5e24"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/sync-with-github/glow.m3u8?updated=20240604172522",
+    "key": "9240bb87bd27e6fe32038c179d4b8a2ea525705fb910351877ad27ceaf00daf7",
+    "content_type": "application/vnd.apple.mpegurl",
+    "bytes": 238,
+    "sha256": "2c23d97b352279ac18c13fffb6090d6a7ef10ef837c31bfdd5a25d3232db5df3"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/7769-21fff65a40d1c31e.js",
+    "key": "93be1d2db58929b5fe6fe7edf901ac663dcfd4504c1ed61c8f9ea80acf571ea9",
+    "content_type": "application/javascript",
+    "bytes": 6153,
+    "sha256": "6b877f1b1a85b3564904c4fcc5faf52412324017c80e2c9fdc227db963c85b53"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon-384x384.png",
+    "key": "946a2907b87b17203dda5aee302b61946437434476855a53ab5f8da50ff29654",
+    "content_type": "image/png",
+    "bytes": 1767,
+    "sha256": "88f403dc831b1836abbb7263929083c547688be96b7ee10f03ed6863adff8acf"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/3025df96db45e17e4ce4a52f5eb60533.svg",
+    "key": "94eb0a6b8c9d41d4f8ff71bc82ba663726a06af3af04aaaf3d96e0e5ac284200",
+    "content_type": "image/svg+xml",
+    "bytes": 797,
+    "sha256": "cab3f414c3b863201e0ddd47db8e6b7e6b1b1784f7cee584afa514f5ef76e91d"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpm-mobile.39d0b377.jpg&w=384&q=100",
+    "key": "97377e437e035c7dd57ed364c0173395dce4e274abde11f3616dc95e39e3823d",
+    "content_type": "image/jpeg",
+    "bytes": 22535,
+    "sha256": "be343521ffc7efb9a31041214b68d25cb1ac4e247c13523d142935db5057450b"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-illustration.7100a376.jpg&w=750&q=75",
+    "key": "98a487afb8bbd75641ebdab846919533735d47b4ab89cad669af6764a55e4d78",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbillboard.a71a6e72.jpg&w=750&q=75",
+    "key": "98cb3281bc0a787a62ebd312f6e8b9553d070def13055822b74615f198528306",
+    "content_type": "image/jpeg",
+    "bytes": 150103,
+    "sha256": "28f42d64b1f8838675a584fb6503dfe5791e9754c5ffa59d8ae62c9ca1625603"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/c38fff878bfff5de53290840299693b0.svg",
+    "key": "9d048767fb39f560e2436c25f92bb7028d1c552364a5ab5606e787e280c2f3bf",
+    "content_type": "image/svg+xml",
+    "bytes": 1170,
+    "sha256": "f45cac22ec99ba0a403cd2229c6ea1f2190b2bea2e5d366b8fd01945d1e076e6"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/work-together/waves.mp4?updated=20240524151254",
+    "key": "9fab07f18e44f544f49c1ed36bfc4f5cea193e16182bc5a3179073f31b4904af",
+    "content_type": "video/mp4",
+    "bytes": 2664779,
+    "sha256": "d73507059e1ea16d6923377f887cc7c009bc7661bdd61ac2d66bc0ae1fca3b09"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/work-together/call2.ts?updated=20240531133244",
+    "key": "a4995246ba5c10edce94579646ac82da257edacb1e4fa542ef184ac1a6624861",
+    "content_type": "video/mp2t",
+    "bytes": 2095824,
+    "sha256": "ed7181553ca98b04f7c8b40c91fe8289f39525a9f45728f4078302d2a24fe94d"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/fde311dabe5488a415db9fcd19cf3001.svg",
+    "key": "a6476f1d19e33255158faec8ff94182cec9fc043f4ec6b2b4ed7a52f4ef4f543",
+    "content_type": "image/svg+xml",
+    "bytes": 2245,
+    "sha256": "0b3513d26a8c8827793545cd4960de4fdfdb85f81c8ed4e9b6914145615e1234"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcta-illustration.8178f665.jpg&w=1920&q=100",
+    "key": "a76757f43e9723b4416c15f18dd7cb5e0661463f8d51812e840b6d539324a4a9",
+    "content_type": "image/jpeg",
+    "bytes": 118296,
+    "sha256": "b78790d56b1964b63f0642d9b9373fb77bd99a98bd73128b19c9d4b212522cc5"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/collab.aa5fcd89.jpg",
+    "key": "a9229066f7e10dc180189ba4999cc89a5927ee936d5c51243d20f29d20f0d238",
+    "content_type": "image/jpeg",
+    "bytes": 26909,
+    "sha256": "5bd5d2da704a0a15d6bb85d205a04ccd92a722dade95e20b7c95d1dc217ba9fb"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finvite.043fb941.png&w=48&q=100",
+    "key": "acf6d8c02ce4903453c6dba58cad4901571c16ac0c2b947b81e46d0ffc2a4d6f",
+    "content_type": "image/png",
+    "bytes": 3813,
+    "sha256": "f98c2a9aee26672a2611ec60e4f16720d2da064c1add2228b56ed85677d0a7fb"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/27092cdd5f94c6ca1cbb419c2d3fc882.svg",
+    "key": "aef6414e13e598fb638b991d8e3c452183c7b371b869412e42580fcb02204dc4",
+    "content_type": "image/svg+xml",
+    "bytes": 638,
+    "sha256": "e9021bc3eda87e667a5f75328646d9efc97e23221e6d5c1c3a18c81c8795d902"
+  },
+  {
+    "url": "https://huly.io/animations/pages/home/stay-productive/team-planner.riv?updated=20240529135708",
+    "key": "aef903adda4dd61aa706df7373dc2e866649fdebb89f974fcbd0771e5736da63",
+    "content_type": "application/octet-stream",
+    "bytes": 1662499,
+    "sha256": "4289345fe56aac7d7a633b9b7f53bc130bdad112306b40f8100a4007ad51f603"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/ba9851c3c22cd980-s.woff2",
+    "key": "af2248fa206afef55ca36cb9bae8283ab8635e662556a78cf26c880365c88ebd",
+    "content_type": "font/woff2",
+    "bytes": 25844,
+    "sha256": "fccca918fea40089dacadc7045861314d1a6bc91f1f323cc1eeb22ebcdb321b5"
+  },
+  {
+    "url": "https://huly.io/animations/pages/home/stay-productive/time-blocking.riv?updated=20240530185957",
+    "key": "af92a24cba420161bd1a6b0b76002da4a861297a9e4c36fa721e9dd7eaa2a27e",
+    "content_type": "application/octet-stream",
+    "bytes": 879876,
+    "sha256": "ef18524ebf088cc5ba826d10bdc42be6b5b2d0cf2fc74a16523a2cd0947135bb"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-illustration.7100a376.jpg&w=1920&q=75",
+    "key": "afc2fe689dd622d28f689762243d08fa776bf2fa8fb2fa15d5c18cd53086fc73",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/6214-609955c26d375cda.js",
+    "key": "b2361bea26d2527a65cfb2973265619d3fc7fe1c7072a4c01c6373b70e40cb96",
+    "content_type": "application/javascript",
+    "bytes": 28518,
+    "sha256": "f791a1b28f92d86555867741754c79db3c548e2e5ec45589d207fa33a2086f2c"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/plan-work.26bcf442.jpg",
+    "key": "b36b077f6ec08c9180a8c8205aa67293ad9d40905f63ea7ce890fa8624f7a12e",
+    "content_type": "image/jpeg",
+    "bytes": 15710,
+    "sha256": "f56fb484c8e4cca68450e9343aa12e2d126108f6bb05a6623fbe60a78e4e8e2a"
+  },
+  {
+    "url": "https://huly.io/animations/pages/home/stay-productive/hotkeys.riv?updated=20240606113436",
+    "key": "b40d793433fef7ace078730544b8c9994d0b8e8c3eb8b47bb8c7679d634545b2",
+    "content_type": "application/octet-stream",
+    "bytes": 667318,
+    "sha256": "d2a1c48d8f6aa78aaa8dd26da14ec980f32cd9a9db8cc50114f2ae390fe88883"
+  },
+  {
+    "url": "https://huly.io/animations/pages/pricing/icons.riv",
+    "key": "b441ab3e43826133b53b29c4662cec3a8967b5b216b258acd5ea3af970f57d6a",
+    "content_type": "application/octet-stream",
+    "bytes": 1048209,
+    "sha256": "4a6380be86c073d804e3972cf8777ce1bcaf33563b648a2820538dc18b844211"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/3526-fad9e2c696deb3dc.js",
+    "key": "b6cd2e941409e49168274977beaf3338dae95717d601598611a23435b77f7ac3",
+    "content_type": "application/javascript",
+    "bytes": 123668,
+    "sha256": "4cf1eb9a45737c33ecbce889412e61a714cebfacde0732b5447bdfaa0c5a59ef"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon-512x512.png",
+    "key": "b8b675c21c4e0f09e8dcd9665ecbf18fbffa61a23097c11c8bdf3ba98161a26b",
+    "content_type": "image/png",
+    "bytes": 1958,
+    "sha256": "b79896c8a3ea177ddf45f7cb72833556da827e32ad25a13ec13f73f54f34e31d"
+  },
+  {
+    "url": "https://huly.io/animations/pages/home/knowledge/cards.riv?updated=20240531180430",
+    "key": "b8be98c72c27ebcd3681e983bb2a20a899066f2be8fa386334b9ef0f23945cd0",
+    "content_type": "application/octet-stream",
+    "bytes": 544889,
+    "sha256": "13b14a54f7181dfe33a50d33012a9143e5ce816a683013154040ebb8f0227434"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcalendar.74569b09.png&w=256&q=100",
+    "key": "b928eda9854a877a0ab543ee614375b00582bc589140c94ec29356d2cfe6b552",
+    "content_type": "image/png",
+    "bytes": 160737,
+    "sha256": "15bbd5a90b1c8014e3bc6d6770a1b91f9d0c51678aa2b19ec47cd0e30666bc8f"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon-144x144.png",
+    "key": "b9cb270c6d211bc696cd9eaa895aca574eaa78f3869d0ada59a4e25865260be2",
+    "content_type": "image/png",
+    "bytes": 599,
+    "sha256": "d4b53be0a588b89b0947e99e409999cb2949d10af1ae793737065df6da37942f"
+  },
+  {
+    "url": "https://huly.io/animations/pages/home/stay-productive/notifications.riv?updated=20240529135708",
+    "key": "b9d7e89d3c6723dea6947019e450121263a2f612f648702e7c9b697ff411f3e9",
+    "content_type": "application/octet-stream",
+    "bytes": 201357,
+    "sha256": "042966579d28ef02c0a3ea4050621e615b08e63ffca43b7721f1ff75e43903b3"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/sync-with-github/glow1.ts?updated=20240604172522",
+    "key": "bd5174798b21dcc66f58d3e699ff32a46d76b01ad33b9ec061a1e5fe23b23125",
+    "content_type": "video/mp2t",
+    "bytes": 3504884,
+    "sha256": "d73bdb4c5f847da642608cbb56515a1cf32491046f26ecabfae1572959bfbabb"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/app/(website)/layout-8244eaec6a9a7980.js",
+    "key": "c04a2db3c94441912a03886a6a0853d71bef7c16854f37d73e0f4567bddd484c",
+    "content_type": "application/javascript",
+    "bytes": 10620,
+    "sha256": "38b3a54c0954ea76509924112772caa78f9c3afd74a159868db300423c81442f"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcollab-mobile.a7137137.jpg&w=640&q=100",
+    "key": "c297bccd00f66e82f151e37cbf659339b5bfee17b1402f0b0c7e084154b4d464",
+    "content_type": "image/jpeg",
+    "bytes": 22663,
+    "sha256": "8061e05cdb4121694381e4dd78831fa95795f6fd43bdbd8981312482df310493"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/notes-mobile.2bf5fcba.jpg",
+    "key": "c2e78416515a1ed0f531eff7aa67f0b9623d9c5f58934293d2f967a35c1f1048",
+    "content_type": "image/jpeg",
+    "bytes": 18476,
+    "sha256": "65b481cd57ffd1d13dd30f26d9b50a85a7f3b13af628d91bafe4573ef0887883"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Forange-pin-image.5c9a9e65.jpg&w=96&q=75",
+    "key": "c301643d7c36916fb4e4243ab07f87b2f83147385618c95f6e83af152bee20fa",
+    "content_type": "image/jpeg",
+    "bytes": 3847,
+    "sha256": "963a63dabfc61508fcf6d060d07fbfc5d37c941a8cfc895c7d761f53ff02d5a3"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/cta-illustration.8178f665.jpg",
+    "key": "c75352c1aab9c4dfc883c7195a75197928187c4a17382a325adf60587c182c82",
+    "content_type": "image/jpeg",
+    "bytes": 118296,
+    "sha256": "b78790d56b1964b63f0642d9b9373fb77bd99a98bd73128b19c9d4b212522cc5"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fteammates.c5a8e1bf.jpg&w=1080&q=100",
+    "key": "cc9caf731fdc8fc60b92408d95ba385f69946127d1cf2c6054229b66ea33c445",
+    "content_type": "image/jpeg",
+    "bytes": 32640,
+    "sha256": "40b5e9f52b95c7cb79cd15eb88a171e4bdf9172d80d2cd91400a8e066f723d6f"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/main-app-d0abb3f3fa358037.js",
+    "key": "cd3d92e25e8def69ccae816918b8564f2d37f1d8c29809ce65f0c8d2b6be8118",
+    "content_type": "application/javascript",
+    "bytes": 649,
+    "sha256": "8332163b774ada00c1c28d5e799ef741f793678365b2e1844affbf625221bf2a"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/plan-work-mobile.d9e8f583.jpg",
+    "key": "cdffce8ba372b6c28c08e5da65daa5e2d2a6465992889999ff4ad9db66de6e55",
+    "content_type": "image/jpeg",
+    "bytes": 14691,
+    "sha256": "43e5f48220a5eb8c594abe019cb03a41671c56af6029d1f587a7219d412ef572"
+  },
+  {
+    "url": "https://huly.io/_next/static/css/2cfc5f73f17d6511.css",
+    "key": "d2adf11cb65e3a1e48f476488ca84cc7b06fe6d9b0a6971d20ef8ce02288541f",
+    "content_type": "text/css; charset=utf-8",
+    "bytes": 114537,
+    "sha256": "051871f4aad2cc6a668a7103fd5f5a2d31356170be739dea8b65adf087d5a8db"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/94335654ac2c77fea3702d39fa03d0e5.svg",
+    "key": "d459362d19f66db910de5ad30a561e3fbb54e80fc450220f8618484a93f49f22",
+    "content_type": "image/svg+xml",
+    "bytes": 2029,
+    "sha256": "95daabd2674123bd5c22adf770ba303ee76c377a7bcec16dc145a35e9974292c"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/pm.57044e5b.jpg",
+    "key": "d4d444a26098b18a31fa2d9fed7088567ac9d9c4455cbbc0aac93364e09a49cf",
+    "content_type": "image/jpeg",
+    "bytes": 27966,
+    "sha256": "992d835efda8b70b09d2c2483c478d9ba839acf116dfae9cd38633c65bbb46a6"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fplan-work.26bcf442.jpg&w=384&q=100",
+    "key": "d5a35a89aa2e429ea6af68e380cb73162463bfa4f74a9cbca0d6b79913c179f4",
+    "content_type": "image/jpeg",
+    "bytes": 15710,
+    "sha256": "f56fb484c8e4cca68450e9343aa12e2d126108f6bb05a6623fbe60a78e4e8e2a"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/4439-cf10f9805a33d329.js",
+    "key": "d65dd83de99344d710eb0ae91e5b837896922b6ed120ddbbd1f8d413545671c0",
+    "content_type": "application/javascript",
+    "bytes": 48571,
+    "sha256": "3811b9c92e5bbd689dd01fcebb275d51bdf8568ce6d8a518675e0de87bd5c2a4"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/7338cddab3021d50f73a3d36c88df490.svg",
+    "key": "d6d7a5d3902b9487f3887f578eb98692150198624c9fc3cd7d783b2a5cb09b4a",
+    "content_type": "image/svg+xml",
+    "bytes": 3274,
+    "sha256": "69e4954d77a7bbb5f8dd8ba006ac8a9cb92e1610075355b3959f5bc102a7eb09"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcta-illustration-mobile.621dcd29.jpg&w=828&q=100",
+    "key": "d7d1dd62c7f159078e217f9bb2da44b7b4a43d8d18f102d646626e21bd8398f9",
+    "content_type": "image/jpeg",
+    "bytes": 34351,
+    "sha256": "be657704857bc9eecdca0053e4f4fbc790833b95b53fe1f6ab5e2eed4329f186"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/0f9e183a12bee7af6da9f9a175c71d3a.svg",
+    "key": "d7ec1175b1d2d33e73c63483b1fd89c9d0dffefa9f7c801233665726469d5f66",
+    "content_type": "image/svg+xml",
+    "bytes": 21467,
+    "sha256": "e3aa79657f2fd1a4f431bfc119889d0dcc0a40553df53f35f9fcb1d057c58207"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/0e5b98ef7d38250f3aee6888407436e3.svg",
+    "key": "d99fa23166e6748756e18c06212a4d9dc6d7ce612c8cc496b6fa66a9353a05bc",
+    "content_type": "image/svg+xml",
+    "bytes": 680,
+    "sha256": "f6ca516b194b3d7d36345de3156e5a15bf0b632b3779187004d760fea7f23496"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fteammates-mobile.8dc948be.jpg&w=384&q=100",
+    "key": "db861d40a8d959fa724442438bc64eb1598b870d1eaef8c0bd25c734fc1b53bd",
+    "content_type": "image/jpeg",
+    "bytes": 17621,
+    "sha256": "e025610c0d245505dc5cd7f2c26a2082f56f5e0050ae475ca3f66868d1e70032"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnotes-mobile.2bf5fcba.jpg&w=640&q=100",
+    "key": "dd5b58d30c99f8086f17f5637ee0270a166b1d18a19f7be782b0ddcb51d058c4",
+    "content_type": "image/jpeg",
+    "bytes": 18476,
+    "sha256": "65b481cd57ffd1d13dd30f26d9b50a85a7f3b13af628d91bafe4573ef0887883"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftasks-mobile.abb306cb.jpg&w=384&q=100",
+    "key": "de9024834be0c05741bfa41fd355ded2d95392e1be9ed6a652485bbea7b11c28",
+    "content_type": "image/jpeg",
+    "bytes": 15330,
+    "sha256": "b39ed1cabe7e9696974330aa04d3ee3babae5bc502e7a5e12ee8d0bafa7da091"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/hero-illustration.7100a376.jpg",
+    "key": "e11de1a7c50f538ca5afe9ddc142ecaf33ecf5a431b9952175226e6f6ff8b1af",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/352118264d839bffe60735ff4aeed26f.svg",
+    "key": "e15c32b6d5f011f579c2b5354606d208791026322f03d855143c19e24daad422",
+    "content_type": "image/svg+xml",
+    "bytes": 2634,
+    "sha256": "2d4370f5bc88281833647c873957c7886b7d351c5bad831327bef171280aa1f7"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-illustration.7100a376.jpg&w=640&q=75",
+    "key": "e43eb2425d950f2e4fbb680c9b17a99d72778dd4781266082c3bddfce5971c06",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/3bc5be3742f9738f5cc92dd99ca8b0b0.svg",
+    "key": "e5a9d513720e77c36e2affd180cd597c53f0bf4eb516f947c1bf1c5dffb8474a",
+    "content_type": "image/svg+xml",
+    "bytes": 1296,
+    "sha256": "eb3c491a2b76534c96f2f9a3dd54a8bc6d210d488653b6f7c724727e2f653510"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/invite.043fb941.png",
+    "key": "e60340642a39beb2eadab5da86a068937845885ad7af93e7d48de480b076c1fd",
+    "content_type": "image/png",
+    "bytes": 3813,
+    "sha256": "f98c2a9aee26672a2611ec60e4f16720d2da064c1add2228b56ed85677d0a7fb"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/lines-bg.dffccec4.png",
+    "key": "e866c14a83cb12090b220dbab14c8d69dffe28b6f2eab9a41aa5aa98b3c4d491",
+    "content_type": "image/png",
+    "bytes": 194228,
+    "sha256": "c539563e00654d60f9fde9cb1ce322c7e2814130e66d60f2dc02588794fbc1e1"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fplan-work-mobile.d9e8f583.jpg&w=640&q=100",
+    "key": "ea3b4b18a92b432d8236a5ab9243c932d36b98ab220e25f02e28b6d4da8dd6c0",
+    "content_type": "image/jpeg",
+    "bytes": 14691,
+    "sha256": "43e5f48220a5eb8c594abe019cb03a41671c56af6029d1f587a7219d412ef572"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/19cfc7226ec3afaa-s.woff2",
+    "key": "ea3d951763f66045c3e7c40a493b1b773084961201d60f7ab5930027446a5513",
+    "content_type": "font/woff2",
+    "bytes": 19044,
+    "sha256": "46dd4cdca58c26ae87cc6927657bf83b2e8abfc39ffd0ab176e301a8d28d22bf"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon-96x96.png",
+    "key": "ea84f0b7b138ce9b6c79f6eb0c813f9b4775162b0b481aa37118a84c81a14a5b",
+    "content_type": "image/png",
+    "bytes": 436,
+    "sha256": "c27f90fdff493fe9f4ddeccc6f462981cd3d261d58a547a2765e8e67b089196f"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/c1edb00984cbfb46dd8eda516738f4f0.svg",
+    "key": "eac20bd98483310857e618abec4163aeed88ca283e8df962079a969f1ae3a114",
+    "content_type": "image/svg+xml",
+    "bytes": 2067,
+    "sha256": "00d109baa966d9ee2b86163a41fd16f8201ed619d9ca9bc2414058c3c5191c44"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/cta-illustration-mobile.621dcd29.jpg",
+    "key": "ebe05227fb9775b51d360412930135ccd9f3f3833d347deb47a554a7358e487f",
+    "content_type": "image/jpeg",
+    "bytes": 34351,
+    "sha256": "be657704857bc9eecdca0053e4f4fbc790833b95b53fe1f6ab5e2eed4329f186"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/6cad5c6f35277cc12565a6826b9940bf.svg",
+    "key": "ee5199ca7f3ecdc9a382e817b1afe663fe2fa1449286b1d51fc27a5a54194e04",
+    "content_type": "image/svg+xml",
+    "bytes": 622,
+    "sha256": "8aa690b5ae3acd3d6a01c1e5c145d5c6fe4f3570ef9d717abe456dc2c64ea02f"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/68af230db56f9e75d64156987f7e1b09.svg",
+    "key": "f077c2a31e98e6093b9ecbb9ecef4d5f14a77c22f250ec5c0eac230a32e272e3",
+    "content_type": "image/svg+xml",
+    "bytes": 1374,
+    "sha256": "0937c814bc7849bcbea5499d65b4b67805742dee7bb3bcf6928a6cc4a7389972"
+  },
+  {
+    "url": "https://huly.io/videos/pages/home/sync-with-github/glow2.ts?updated=20240604172522",
+    "key": "f08776b325fc456f52d967f150c05952908a2b9ce11b3bd2fa07ca153713f34e",
+    "content_type": "video/mp2t",
+    "bytes": 2945020,
+    "sha256": "0c870253e7ccbabc40e7a35320bf7adc41d584b86baa757c6460af33bfbeba01"
+  },
+  {
+    "url": "https://huly.io/favicon/favicon.svg",
+    "key": "f17b83ab9c658a8ea21a404515a35c1ad1b4811167365041d2591a1d90d80f3a",
+    "content_type": "image/svg+xml",
+    "bytes": 962,
+    "sha256": "850f109c338f5c31260d412b0d278e9e231554abb24aa202506c25e1e245154c"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnotes-mobile.2bf5fcba.jpg&w=384&q=100",
+    "key": "f470d7f3b60711a6dd04861bdc4bf2013159f2205566d48ab9b83fad763186d4",
+    "content_type": "image/jpeg",
+    "bytes": 18476,
+    "sha256": "65b481cd57ffd1d13dd30f26d9b50a85a7f3b13af628d91bafe4573ef0887883"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/app/layout-bc33ae06a437ea6b.js",
+    "key": "f4b57d83436b0e9da604a6197d2c5f520cbe8f15c54ea479a6b8ff566cf51db8",
+    "content_type": "application/javascript",
+    "bytes": 1717,
+    "sha256": "0715ca797bda90ff0c1a1654cce30c53affb5c946af4ce2d1c623d6c26fe47a5"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/e4c3a7bd600393b1420b0ffef056534d.svg",
+    "key": "f75ebb0dc2fea9e81d8099ec96297bd292ccd00d6a842f4cfb8ce5931af91288",
+    "content_type": "image/svg+xml",
+    "bytes": 157640,
+    "sha256": "59a082193a739f7dc2475f7be2e4375584c3c9c6bb731257368010794eef9ae3"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/87ab89bc5f3971b89a5b5f36d0162382.svg",
+    "key": "f779b5494303ca93cfa1e3d3362818151cec27d850a3251d383b79317b7bf274",
+    "content_type": "image/svg+xml",
+    "bytes": 664,
+    "sha256": "7c411898c7d09af33659fc8cbebb135d0432d938f731241e11863b99d420a5b7"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/7708-26f95246ca74322e.js",
+    "key": "f78b5d625f8c1aa5d86ef56337440a4f9e6f26ad4fc5692486ef7ce144f95041",
+    "content_type": "application/javascript",
+    "bytes": 78182,
+    "sha256": "a9ca611f7805be8033bb6a02abd45ddc5a27db2f1fdc657a7fa6f4326ab355c5"
+  },
+  {
+    "url": "https://huly.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-illustration.7100a376.jpg&w=3840&q=75",
+    "key": "fa5d10cfd73370a783b7c2da54ae130b488633347b4d2fedf6b8b5f11843ae9d",
+    "content_type": "image/jpeg",
+    "bytes": 131000,
+    "sha256": "64ce88c062dfecc08a7609356a7bdb12c0f86569e8244c2ee285dadcf1504930"
+  },
+  {
+    "url": "https://huly.io/_next/static/chunks/webpack-9fd23c718d92c148.js",
+    "key": "fbdd3d1b4fe7c3de9cd1623edfa0cf2b764b72c01f21c819f58b9b26265634da",
+    "content_type": "application/javascript",
+    "bytes": 4192,
+    "sha256": "3c540fd411af7c14790cadce85f6cb5b8a0242c69d63149af1b067ca8c2ffa9c"
+  },
+  {
+    "url": "https://huly.io/_next/static/media/orange-pin-image.5c9a9e65.jpg",
+    "key": "fc309265551aee4a1fca731dd390da070e6c61a72dd116465e2dc68d92cd0552",
+    "content_type": "image/jpeg",
+    "bytes": 6574,
+    "sha256": "bf43a8a4fe2a1e5fc0481f5cd13c13f6b56a220ae917668593cf4c044f4dfd02"
+  }
+]
